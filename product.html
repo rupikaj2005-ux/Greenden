@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop indoor plants at Greenden.">
+    <title>Shop Plants | Greenden</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+
+            <a class="brand" href="index.html">green<span>den.</span></a>
+
+            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+            <nav class="nav-links">
+                <a href="index.html" class="">Home</a>
+                <a href="product.html" class="active">Shop</a>
+                <a href="contact.html" class="">Contact</a>
+            </nav>
+
+            <a class="nav-cta" href="product.html">EXPLORE PLANTS&nbsp; ↗</a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+
+                <span class="eyebrow">Find your new favourite</span>
+
+                <h1>The plant collection.</h1>
+
+                <p>Beautiful greens to make your space feel more like you.</p>
+
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+
+                <div class="shop-tools">
+                    <p class="shop-count" id="shop-count">Showing 8 thoughtfully chosen plants</p>
+
+                    <input class="search-box" id="product-search" type="search" placeholder="Search plants..." aria-label="Search plants">
+                </div>
+
+                <div class="product-grid" id="product-grid">
+
+                    <article class="product-card" data-name="rose plant">
+                        <div class="product-photo">
+                            <img src="rose.jpg" alt="Rose Plant" loading="lazy">
+                            <span class=product-tag>Bestseller</span>
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Rose Plant</h3>
+                            <span class="price">₹1,299</span>
+                        </div>
+
+                        <p class="product-sub">Flowering beauty · Bright indirect light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Rose Plant">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="jasmine plant">
+                        <div class="product-photo">
+                            <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=85" alt="Jasmine Plant" loading="lazy">
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Jasmine Plant</h3>
+                            <span class="price">₹999</span>
+                        </div>
+
+                        <p class="product-sub">Sweet fragrance · Bright light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Jasmine Plant">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="peace lily">
+                        <div class="product-photo">
+                            <img src="Dewy Peace Lilies in Morning Light.png" loading="lazy">
+                            <span class=product-tag>Popular</span>
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Peace Lily</h3>
+                            <span class="price">₹1,499</span>
+                        </div>
+
+                        <p class="product-sub">Elegant foliage · Medium indirect light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Peace Lily">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="spider plant">
+                        <div class="product-photo">
+                            <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=85" alt="Spider Plant" loading="lazy">
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Spider Plant</h3>
+                            <span class="price">₹799</span>
+                        </div>
+
+                        <p class="product-sub">Easy-care favourite · Indirect light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Spider Plant">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="rubber plant">
+                        <div class="product-photo">
+                            <img src="https://images.unsplash.com/photo-1483794344563-d27a8d18014e?auto=format&fit=crop&w=900&q=85" alt="Rubber Plant" loading="lazy">
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Rubber Plant</h3>
+                            <span class="price">₹1,899</span>
+                        </div>
+
+                        <p class="product-sub">Bold glossy leaves · Bright indirect light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Rubber Plant">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="monstera deliciosa">
+                        <div class="product-photo">
+                            <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=900&q=85" alt="Monstera Deliciosa" loading="lazy">
+                            <span class=product-tag>New</span>
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Monstera Deliciosa</h3>
+                            <span class="price">₹1,699</span>
+                        </div>
+
+                        <p class="product-sub">Statement foliage · Filtered light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Monstera Deliciosa">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="snake plant">
+                        <div class="product-photo">
+                            <img src="Snake+Plant.jpg" alt="Snake Plant" loading="lazy">
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Snake Plant</h3>
+                            <span class="price">₹899</span>
+                        </div>
+
+                        <p class="product-sub">Low-maintenance · Low to bright light</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Snake Plant">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                    <article class="product-card" data-name="green foliage plant">
+                        <div class="product-photo">
+                            <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=900&q=85" alt="Green Foliage Plant" loading="lazy">
+                        </div>
+
+                        <div class="product-meta">
+                            <h3>Green Foliage Plant</h3>
+                            <span class="price">₹1,099</span>
+                        </div>
+
+                        <p class="product-sub">A fresh touch for your space</p>
+
+                        <button class="text-link add-button" type="button" data-plant="Green Foliage Plant">ADD TO BAG&nbsp; +</button>
+                    </article>
+
+                </div>
+
+                <p id="no-results" class="empty-state" hidden>No plants match your search. Try another name.</p>
+
+                <p class="form-message" id="bag-message" aria-live="polite"></p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-top">
+
+                <div>
+                    <a class="brand" href="index.html">green<span>den.</span></a>
+
+                    <p class="footer-copy">Thoughtfully chosen plants for calmer, greener and more beautiful spaces.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="product.html">Shop plants</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 Greenden Studio. Made for people who love living things.
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
